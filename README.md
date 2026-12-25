@@ -4,7 +4,9 @@
 
 An OpenChamber extension that shows the open session as a live 3D office. Each root session is an office, and its subagents are the staff. The Claude Code version is a separate project, [AI-Ofis](https://github.com/baranbakir/AI-Ofis).
 
-"Ofis" is Turkish for "office". The text inside the office is currently in Turkish only.
+![AI Ofis open beside a chat in OpenChamber](docs/openchamber.jpg)
+
+"Ofis" is Turkish for "office". The office is in Turkish when OpenChamber is set to Turkish, otherwise in English.
 
 ## Install
 

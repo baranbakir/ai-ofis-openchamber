@@ -444,7 +444,7 @@ var LABELS = {
   webfetch: "Sayfa okuyor:",
   websearch: "Web aramas\u0131:",
   skill: "Beceri:",
-  execute: "Betik \xE7al\u0131\u015Ft\u0131r\u0131yor"
+  execute: "Betik \xE7al\u0131\u015Ft\u0131r\u0131yor:"
 };
 var OfficeTranslator = class {
   sessions = /* @__PURE__ */ new Map();

@@ -1,3 +1,5 @@
+import { known, setLang } from '../../ai-ofis/src/shared/i18n.ts';
+import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
@@ -83,4 +85,12 @@ test('alt ajanın alt ajanı aynı ofiste, görevi kendi üstünden alır; MCP a
   assert.ok(out.some(({ event: e }) => e.type === 'task_delegate' && e.fromId === 'ses_b'));
   t.translate(ev('session.tool.input.started', { sessionID: 'ses_c', id: 'x', name: 'github_list_issues' }));
   assert.ok(t.translate(ev('session.tool.called', { sessionID: 'ses_c', id: 'x', input: {} })).some(({ event: e }) => e.type === 'tool_system' && e.label === 'github'));
+});
+
+test('servisin yazdığı her sabit metnin İngilizcesi vardır', () => {
+  const source = fs.readFileSync(new URL('../src/translate.ts', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\/|\/\/ .*/g, '');
+  const texts = [...source.matchAll(/'([^'\n]*)'|`([^`$\n]*)/g)].map((m) => (m[1] ?? m[2]).trim()).filter((s) => /[çğıöşüÇĞİÖŞÜ]/.test(s));
+  assert.ok(texts.length > 15);
+  setLang('en');
+  try { for (const s of [...texts, 'Durduruldu', 'Bitti', 'Beceri:']) assert.notEqual(known(s), s, `İngilizcesi yok: ${s}`); } finally { setLang('tr'); }
 });

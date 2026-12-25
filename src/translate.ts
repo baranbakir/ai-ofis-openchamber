@@ -18,7 +18,7 @@ export const EVENT_TYPES = [
 
 const LABELS: Record<string, string> = {
   read: 'Okuyor:', write: 'Yazıyor:', edit: 'Düzenliyor:', patch: 'Düzenliyor:', apply_patch: 'Düzenliyor:', grep: 'Arıyor:', glob: 'Dosya arıyor:',
-  webfetch: 'Sayfa okuyor:', websearch: 'Web araması:', skill: 'Beceri:', execute: 'Betik çalıştırıyor',
+  webfetch: 'Sayfa okuyor:', websearch: 'Web araması:', skill: 'Beceri:', execute: 'Betik çalıştırıyor:',
 };
 
 interface Tool { name: string; input: Record<string, unknown> }

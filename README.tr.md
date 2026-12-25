@@ -4,6 +4,10 @@
 
 OpenChamber'da açık olan oturumu 3D ofis olarak gösterir. Her kök oturum bir ofistir, subagent'lar o ofisin personelidir. Claude Code sürümü ayrı bir projedir: [AI-Ofis](https://github.com/baranbakir/AI-Ofis).
 
+![OpenChamber'da sohbetin yanında açık AI Ofis](docs/openchamber.jpg)
+
+OpenChamber'ın dili Türkçeyse ofis Türkçe, değilse İngilizcedir.
+
 ## Kurulum
 
 1. OpenChamber'da **Settings → Extensions** sayfasını açın.
