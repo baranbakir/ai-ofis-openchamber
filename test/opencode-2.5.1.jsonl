@@ -1,0 +1,82 @@
+{"type":"session.created","data":{"sessionID":"ses_000000000001","slug":"clever-planet","version":"2.5.1","subpath":""}}
+{"type":"session.created","data":{"sessionID":"ses_000000000002","slug":"proud-rocket","version":"2.5.1","subpath":""}}
+{"type":"session.created","data":{"sessionID":"ses_000000000003","slug":"nimble-knight","version":"2.5.1","subpath":""}}
+{"type":"session.inbox.enqueued","data":{"inboxID":"msg_2ae798f40001S2DBuas84cwDXq","sessionID":"ses_000000000002","item":{"type":"user","payload":{"text":"SORU denemesi"},"delivery":"steer"}}}
+{"type":"session.inbox.enqueued","data":{"inboxID":"msg_2ae798f42001EtOU27tnni3TcX","sessionID":"ses_000000000003","item":{"type":"user","payload":{"text":"ANA denemesi"},"delivery":"steer"}}}
+{"type":"session.inbox.enqueued","data":{"inboxID":"msg_2ae798f430010P0z5qFmYsubkc","sessionID":"ses_000000000001","item":{"type":"user","payload":{"text":"IZIN denemesi"},"delivery":"steer"}}}
+{"type":"session.execution.started","data":{"sessionID":"ses_000000000002"}}
+{"type":"session.execution.started","data":{"sessionID":"ses_000000000003"}}
+{"type":"session.execution.started","data":{"sessionID":"ses_000000000001"}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000002","assistantMessageID":"msg_2ae79918f001gpXHQ06rBh91my","ordinal":0}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7991a90015LjnL31e6KamzO","ordinal":0}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000001","assistantMessageID":"msg_2ae7991c3001klMdL9t7GcEgb4","ordinal":0}}
+{"type":"session.renamed","data":{"sessionID":"ses_000000000002","title":"Ofis denemesi"}}
+{"type":"session.tool.input.started","data":{"sessionID":"ses_000000000002","assistantMessageID":"msg_2ae79918f001gpXHQ06rBh91my","id":"call_1","name":"question"}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000002","assistantMessageID":"msg_2ae79918f001gpXHQ06rBh91my","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.tool.called","data":{"sessionID":"ses_000000000002","assistantMessageID":"msg_2ae79918f001gpXHQ06rBh91my","id":"call_1","input":{"questions":[{"question":"Hangi renk?","header":"Renk","options":[{"label":"Mavi","description":"m"},{"label":"Yeşil","description":"y"}]}]},"executed":false}}
+{"type":"session.renamed","data":{"sessionID":"ses_000000000003","title":"Ofis denemesi"}}
+{"type":"session.tool.input.started","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7991a90015LjnL31e6KamzO","id":"call_2","name":"subagent"}}
+{"type":"session.tool.input.started","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7991a90015LjnL31e6KamzO","id":"call_3","name":"subagent"}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7991a90015LjnL31e6KamzO","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.tool.called","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7991a90015LjnL31e6KamzO","id":"call_2","input":{"agent":"explore","description":"Dosyaları tara","prompt":"ALT:tara"},"executed":false}}
+{"type":"session.tool.called","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7991a90015LjnL31e6KamzO","id":"call_3","input":{"agent":"general","description":"Selam testini yaz","prompt":"ALT:yaz"},"executed":false}}
+{"type":"session.renamed","data":{"sessionID":"ses_000000000001","title":"Ofis denemesi"}}
+{"type":"session.tool.input.started","data":{"sessionID":"ses_000000000001","assistantMessageID":"msg_2ae7991c3001klMdL9t7GcEgb4","id":"call_7","name":"shell"}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000001","assistantMessageID":"msg_2ae7991c3001klMdL9t7GcEgb4","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.tool.called","data":{"sessionID":"ses_000000000001","assistantMessageID":"msg_2ae7991c3001klMdL9t7GcEgb4","id":"call_7","input":{"command":"curl http://127.0.0.1:1/","description":"İzinli komut"},"executed":false}}
+{"type":"form.created","data":{"form":{"id":"frm_2ae799569001O89cLmWWNJHjEe","sessionID":"ses_000000000002","title":"Questions","metadata":{"kind":"question","tool":{"messageID":"msg_2ae79918f001gpXHQ06rBh91my","id":"call_1"}},"fields":[{"key":"q0","title":"Renk","description":"Hangi renk?","type":"string","options":[{"value":"Mavi","label":"Mavi","description":"m"},{"value":"Yeşil","label":"Yeşil","description":"y"}],"custom":true}]}}}
+{"type":"permission.asked","data":{"id":"per_2ae799597001L4e1IrdnwXxZUs","sessionID":"ses_000000000001","action":"shell","resources":["curl http://127.0.0.1:1/"],"save":["curl *"],"source":{"type":"tool","messageID":"msg_2ae7991c3001klMdL9t7GcEgb4","id":"call_7"}}}
+{"type":"session.created","data":{"sessionID":"ses_000000000004","slug":"tidy-eagle","version":"2.5.1","parentID":"ses_000000000003","subpath":"","title":"Selam testini yaz","agent":"general"}}
+{"type":"session.inbox.enqueued","data":{"inboxID":"msg_2ae79959d002O8C236pyTkqvYC","sessionID":"ses_000000000004","item":{"type":"user","payload":{"text":"You are a subagent spawned by another session.\nALT:yaz"},"delivery":"steer"}}}
+{"type":"session.tool.success","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7991a90015LjnL31e6KamzO","id":"call_3","content":[{"type":"text","text":"The subagent is working in the background (sessionID: ses_000000000004). You will receive a <background-result kind=\"subagent\"> message when it goes idle, and again after each later round of work.\nDO NOT sleep, poll, proactively check on its progress, or duplicate this subagent's work.\nWork on non-overlapping tasks, or briefly tell the user what you launched and end your response.\nTo send it follow-ups or change its instructions while it runs, call subagent again with this sessionID."}],"metadata":{"sessionID":"ses_000000000004","status":"running","truncated":false},"executed":false}}
+{"type":"session.created","data":{"sessionID":"ses_000000000005","slug":"swift-rocket","version":"2.5.1","parentID":"ses_000000000003","subpath":"","title":"Dosyaları tara","agent":"explore"}}
+{"type":"session.inbox.enqueued","data":{"inboxID":"msg_2ae7995a5002pXfYEnx414sHD0","sessionID":"ses_000000000005","item":{"type":"user","payload":{"text":"You are a subagent spawned by another session.\nALT:tara"},"delivery":"steer"}}}
+{"type":"session.tool.success","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7991a90015LjnL31e6KamzO","id":"call_2","content":[{"type":"text","text":"The subagent is working in the background (sessionID: ses_000000000005). You will receive a <background-result kind=\"subagent\"> message when it goes idle, and again after each later round of work.\nDO NOT sleep, poll, proactively check on its progress, or duplicate this subagent's work.\nWork on non-overlapping tasks, or briefly tell the user what you launched and end your response.\nTo send it follow-ups or change its instructions while it runs, call subagent again with this sessionID."}],"metadata":{"sessionID":"ses_000000000005","status":"running","truncated":false},"executed":false}}
+{"type":"session.execution.started","data":{"sessionID":"ses_000000000004"}}
+{"type":"session.execution.started","data":{"sessionID":"ses_000000000005"}}
+{"type":"form.replied","data":{"id":"frm_2ae799569001O89cLmWWNJHjEe","sessionID":"ses_000000000002","answer":{"q0":"Mavi"}}}
+{"type":"session.tool.success","data":{"sessionID":"ses_000000000002","assistantMessageID":"msg_2ae79918f001gpXHQ06rBh91my","id":"call_1","content":[{"type":"text","text":"User has answered your questions: \"Hangi renk?\"=\"Mavi\". You can now continue with the user's answers in mind."}],"metadata":{"answers":[["Mavi"]],"truncated":false},"executed":false}}
+{"type":"permission.replied","data":{"sessionID":"ses_000000000001","requestID":"per_2ae799597001L4e1IrdnwXxZUs","reply":"reject"}}
+{"type":"session.tool.failed","data":{"sessionID":"ses_000000000001","assistantMessageID":"msg_2ae7991c3001klMdL9t7GcEgb4","id":"call_7","error":{"type":"aborted","message":"The user declined this tool call"},"executed":false}}
+{"type":"session.execution.interrupted","data":{"sessionID":"ses_000000000001","reason":"user"}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7995b70019cxWqvkEgEfb4h","ordinal":0}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000004","assistantMessageID":"msg_2ae7995d3001LPfjInPAeCC5k6","ordinal":0}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000005","assistantMessageID":"msg_2ae7995eb001w0gSEuYnVQPjW0","ordinal":0}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000002","assistantMessageID":"msg_2ae799612001kvG67ybNPiIAv0","ordinal":0}}
+{"type":"session.tool.input.started","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7995b70019cxWqvkEgEfb4h","id":"call_10","name":"shell"}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7995b70019cxWqvkEgEfb4h","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.tool.called","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7995b70019cxWqvkEgEfb4h","id":"call_10","input":{"command":"node -e \"process.exit(3)\"","description":"Hatalı komut"},"executed":false}}
+{"type":"session.tool.input.started","data":{"sessionID":"ses_000000000004","assistantMessageID":"msg_2ae7995d3001LPfjInPAeCC5k6","id":"call_13","name":"shell"}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000004","assistantMessageID":"msg_2ae7995d3001LPfjInPAeCC5k6","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.tool.called","data":{"sessionID":"ses_000000000004","assistantMessageID":"msg_2ae7995d3001LPfjInPAeCC5k6","id":"call_13","input":{"command":"echo alt && sleep 1","description":"Alt komut"},"executed":false}}
+{"type":"session.tool.input.started","data":{"sessionID":"ses_000000000005","assistantMessageID":"msg_2ae7995eb001w0gSEuYnVQPjW0","id":"call_14","name":"shell"}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000005","assistantMessageID":"msg_2ae7995eb001w0gSEuYnVQPjW0","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.tool.called","data":{"sessionID":"ses_000000000005","assistantMessageID":"msg_2ae7995eb001w0gSEuYnVQPjW0","id":"call_14","input":{"command":"echo alt && sleep 1","description":"Alt komut"},"executed":false}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000002","assistantMessageID":"msg_2ae799612001kvG67ybNPiIAv0","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.execution.succeeded","data":{"sessionID":"ses_000000000002"}}
+{"type":"session.tool.success","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae7995b70019cxWqvkEgEfb4h","id":"call_10","content":[{"type":"text","text":"(no output)"},{"type":"text","text":"Exit code: 3"}],"metadata":{"status":"completed","truncated":false,"exit":3},"executed":false}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae799a15001KHwO2yGsED04MO","ordinal":0}}
+{"type":"session.tool.input.started","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae799a15001KHwO2yGsED04MO","id":"call_18","name":"read"}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae799a15001KHwO2yGsED04MO","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.tool.called","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae799a15001KHwO2yGsED04MO","id":"call_18","input":{"path":"yok.txt","filePath":"yok.txt"},"executed":false}}
+{"type":"session.tool.failed","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae799a15001KHwO2yGsED04MO","id":"call_18","error":{"type":"tool.execution","message":"File not found: yok.txt"},"executed":false}}
+{"type":"session.tool.success","data":{"sessionID":"ses_000000000005","assistantMessageID":"msg_2ae7995eb001w0gSEuYnVQPjW0","id":"call_14","content":[{"type":"text","text":"alt\n"}],"metadata":{"status":"completed","truncated":false,"exit":0},"executed":false}}
+{"type":"session.tool.success","data":{"sessionID":"ses_000000000004","assistantMessageID":"msg_2ae7995d3001LPfjInPAeCC5k6","id":"call_13","content":[{"type":"text","text":"alt\n"}],"metadata":{"status":"completed","truncated":false,"exit":0},"executed":false}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae799d6d001iOkNm0K2SgbcoI","ordinal":0}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000005","assistantMessageID":"msg_2ae799df600137Apkccu1gcHbA","ordinal":0}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000004","assistantMessageID":"msg_2ae799e19001wJyJp79KTy0e8f","ordinal":0}}
+{"type":"session.tool.input.started","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae799d6d001iOkNm0K2SgbcoI","id":"call_24","name":"write"}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae799d6d001iOkNm0K2SgbcoI","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.tool.called","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae799d6d001iOkNm0K2SgbcoI","id":"call_24","input":{"path":"not.md","filePath":"not.md","content":"not\n"},"executed":false}}
+{"type":"session.tool.success","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae799d6d001iOkNm0K2SgbcoI","id":"call_24","content":[{"type":"text","text":"Wrote file successfully: not.md"}],"metadata":{"truncated":false},"executed":false}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000005","assistantMessageID":"msg_2ae799df600137Apkccu1gcHbA","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.execution.succeeded","data":{"sessionID":"ses_000000000005"}}
+{"type":"session.inbox.enqueued","data":{"inboxID":"msg_2ae7995a80014F52T1108M6s50","sessionID":"ses_000000000003","item":{"type":"synthetic","payload":{"text":"<background-result kind=\"subagent\" sessionID=\"ses_000000000005\" state=\"completed\" description=\"Dosyaları tara\">\nalt bitti\n</background-result>","description":"Dosyaları tara","metadata":{"source":"subagent","childID":"ses_000000000005","agent":"Explore","state":"completed"}},"delivery":"steer"}}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000004","assistantMessageID":"msg_2ae799e19001wJyJp79KTy0e8f","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.execution.succeeded","data":{"sessionID":"ses_000000000004"}}
+{"type":"session.inbox.enqueued","data":{"inboxID":"msg_2ae7995a0001ezaN2y0vfc5Q16","sessionID":"ses_000000000003","item":{"type":"synthetic","payload":{"text":"<background-result kind=\"subagent\" sessionID=\"ses_000000000004\" state=\"completed\" description=\"Selam testini yaz\">\nalt bitti\n</background-result>","description":"Selam testini yaz","metadata":{"source":"subagent","childID":"ses_000000000004","agent":"General","state":"completed"}},"delivery":"steer"}}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae79a0f4001EeLMVaTOrwEPnM","ordinal":0}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae79a0f4001EeLMVaTOrwEPnM","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.reasoning.started","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae79a481001FQZl02PxEPMOdG","ordinal":0}}
+{"type":"session.reasoning.ended","data":{"sessionID":"ses_000000000003","assistantMessageID":"msg_2ae79a481001FQZl02PxEPMOdG","ordinal":0,"text":"Düşünüyorum"}}
+{"type":"session.execution.succeeded","data":{"sessionID":"ses_000000000003"}}

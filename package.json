@@ -1,0 +1,28 @@
+{
+  "name": "ai-ofis-openchamber",
+  "version": "0.1.0",
+  "description": "Watch your OpenChamber sessions and subagents live in a 3D office.",
+  "private": true,
+  "license": "MIT",
+  "repository": "https://github.com/baranbakir/ai-ofis-openchamber",
+  "type": "module",
+  "openchamber": {
+    "apiVersion": 1,
+    "engines": { "openchamber": ">=2.10.0" },
+    "contributes": {
+      "panel": { "id": "ai-ofis", "name": "AI Ofis", "icon": "icon.svg", "entry": "panel/index.html" },
+      "page": true,
+      "service": { "entry": "service/main.js", "runtime": "host", "provides": ["opencode"] }
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "node ../ai-ofis/node_modules/typescript/bin/tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@openchamber/sdk": "2.10.2",
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.0"
+  }
+}
